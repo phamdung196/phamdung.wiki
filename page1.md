@@ -1,1 +1,1 @@
-<script>alert(document.domain)</script>
+<html><script>alert(document.domain)</script></html>
